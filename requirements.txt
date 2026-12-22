@@ -1,0 +1,3 @@
+# Install CUDA-enabled torch and matching torchvision for the server first.
+numpy>=1.24,<3
+Pillow>=9,<13
